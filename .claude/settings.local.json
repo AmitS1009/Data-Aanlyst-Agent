@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -m py_compile app/services/llm.py app/core/config.py)",
+      "Bash(python3 -m py_compile app/services/llm.py app/core/config.py)",
+      "Bash(python3 *)",
+      "Bash(pip list *)",
+      "Bash(pip install *)",
+      "Bash(timeout 10 bash -c \"while ! python3 -c \\\\\"import weasyprint\\\\\" 2>/dev/null; do sleep 1; done\")",
+      "Bash(pkill *)",
+      "Bash(brew services *)",
+      "Bash(brew install *)",
+      "Bash(python3 -c ' *)",
+      "Read(//tmp/**)"
+    ]
+  }
+}

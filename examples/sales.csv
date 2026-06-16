@@ -1,0 +1,9 @@
+date,region,product,revenue,units,channel
+2026-01-01,North,Alpha,12000,120,Online
+2026-01-08,South,Alpha,9000,95,Retail
+2026-01-15,East,Beta,15000,130,Online
+2026-02-01,North,Beta,18000,150,Partner
+2026-02-11,West,Alpha,7000,70,Retail
+2026-03-01,South,Beta,22000,180,Online
+2026-03-18,East,Alpha,17000,145,Partner
+2026-04-01,West,Beta,26000,210,Online

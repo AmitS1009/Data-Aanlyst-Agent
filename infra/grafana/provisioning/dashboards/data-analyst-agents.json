@@ -1,0 +1,18 @@
+{
+  "title": "Data Analyst Agents",
+  "schemaVersion": 39,
+  "panels": [
+    {
+      "type": "timeseries",
+      "title": "Agent runs",
+      "targets": [{ "expr": "sum by (agent,status) (rate(agent_runs_total[5m]))" }],
+      "gridPos": { "x": 0, "y": 0, "w": 12, "h": 8 }
+    },
+    {
+      "type": "timeseries",
+      "title": "Sandbox runs",
+      "targets": [{ "expr": "sum by (status) (rate(sandbox_runs_total[5m]))" }],
+      "gridPos": { "x": 12, "y": 0, "w": 12, "h": 8 }
+    }
+  ]
+}
